@@ -12,6 +12,8 @@ Pruebo software desde la mirada de quien lo usa y diseño pensando en cómo se v
 - Componentes en Storybook y eventos de analítica (GA4 y Google Tag Manager).
 - Diseñé un sistema multiagente de IA que uso a diario para apoyar mis tareas de QA.
 
+<p align="center"><img src="gatitos/gatita-pixel-laptop.svg" width="200" alt="Gatita pixel art tipeando en una laptop lila" /></p>
+
 ### 🎨 UX/UI y diseño
 - Diseñadora gráfica (2020) y certificación en UX/UI (2025).
 - Diseño piezas gráficas y contenido para redes de clientes reales: carteles, tarjetas y posts.
