@@ -1,6 +1,6 @@
 <h1 align="center">Hola, soy Lorena Verón 👋</h1>
 <p align="center"><b>Analista QA Manual y Automation · Diseñadora UX/UI y gráfica</b></p>
-<p align="center"><img src="https://media1.tenor.com/m/y2JXkY1pXkwAAAAd/cat-computer.gif" width="260" alt="Gato tipeando en una laptop" /></p>
+<p align="center"><img src="https://media.tenor.com/zdLODw_MJe4AAAAj/typing-chat.gif" width="180" alt="Gatito pixel tipeando con café" /></p>
 
 Pruebo software desde la mirada de quien lo usa y diseño pensando en cómo se va a probar. Esa doble mirada me ayuda a encontrar problemas de usabilidad antes de que lleguen a producción.
 
@@ -31,6 +31,6 @@ Pruebo software desde la mirada de quien lo usa y diseño pensando en cómo se v
 Ciencia de Datos e Inteligencia Artificial (Institución Cervantes) y Playwright.
 
 ### 📫 Contacto
-<img align="right" src="https://media1.tenor.com/m/77_ljJhZi90AAAAd/cat-sleepy.gif" width="160" alt="Gatito quedándose dormido" />
+<img align="right" src="https://media.tenor.com/Cdsz67OHTE0AAAAj/kitty-cat.gif" width="140" alt="Gatito pixel con corazón rosa" />
 
 <a href="https://www.linkedin.com/in/lorenaelmaveron/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
