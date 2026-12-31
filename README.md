@@ -25,7 +25,7 @@ Pruebo software desde la mirada de quien lo usa y diseño pensando en cómo se v
 - **Diseño y front:** Figma · Illustrator · HTML · CSS · Sass · Bootstrap · JavaScript
 
 ### 📌 Proyectos destacados
-- [cypressCucumberPil](https://github.com/VeronLorena/cypressCucumberPil): pruebas E2E con Cypress y Cucumber (BDD) sobre sitios reales, con Page Objects y capturas para comparación visual.
+- [cypressCucumberPil](https://github.com/VeronLorena/cypressCucumberPil): pruebas E2E con Cypress y Cucumber (BDD) sobre sitios reales, con Page Objects y reporte HTML.
 - [pythonSelenium](https://github.com/VeronLorena/pythonSelenium): automatización con Python, Selenium y pytest-bdd.
 - [Proyecto-Eden](https://github.com/VeronLorena/Proyecto-Eden): automatización con Cypress paso a paso.
 
